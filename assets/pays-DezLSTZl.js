@@ -1,1 +1,0 @@
-import{Et as e,Lt as t,pt as n}from"./index-Ccph67Oc.js";function r(){let{hall:e,net:n}=t();return{usd:e?.blockUsd??(n?n.blockBtc*n.btcUsd:0),btc:n?.blockBtc??0}}var i=t=>t.usd==null?`${n(t.btc)} BTC`:e(t.usd),a=e=>e.state===`orphaned`;export{r as n,i as r,a as t};
